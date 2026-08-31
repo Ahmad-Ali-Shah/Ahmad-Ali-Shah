@@ -23,7 +23,7 @@
 </p>
 <br/>
 
-# 🚀 About Me
+#  About Me
 
 <img align="right" width="180" src="https://raw.githubusercontent.com/Ahmad-Ali-Shah/Ahmad-Ali-Shah/output/snake.svg" alt="" loading="lazy" />
 
@@ -39,20 +39,20 @@
 </p>
 <br/>
 
-# 🏆 Featured Projects
+#  Featured Projects
 
 | Project | Description |
 |---------|-------------|
-| 🚀 **[Metal Slug](https://github.com/i250817-oss/Metal-Slug)** | A complete 2D shooter built in **C++ & SFML** featuring an infinite procedurally generated world, NEAT powered AI player, and FFT voice command launching. |
-| 🛠️ **[SP_Rite Width Finder](https://github.com/i250817-oss/SP_Rite-Width-Finder)** | Tool that automatically detects sprite boundaries, dimensions, and pixel coordinates for game development workflows. |
-| ☀️ **[Solar Energy Optimization](https://github.com/i250817-oss/Solar-Energy-Optimization-WANT)** | Multivariable calculus project analyzing photovoltaic solar panel efficiency using mathematical modeling and linear regression. |
+| **[Metal Slug](https://github.com/i250817-oss/Metal-Slug)** | A complete 2D shooter built in **C++ & SFML** featuring an infinite procedurally generated world, NEAT powered AI player, and FFT voice command launching. |
+| **[SP_Rite Width Finder](https://github.com/i250817-oss/SP_Rite-Width-Finder)** | Tool that automatically detects sprite boundaries, dimensions, and pixel coordinates for game development workflows. |
+| **[Solar Energy Optimization](https://github.com/i250817-oss/Solar-Energy-Optimization-WANT)** | Multivariable calculus project analyzing photovoltaic solar panel efficiency using mathematical modeling and linear regression. |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a371f7,50:58a6ff,100:3fb950&height=3&section=header" width="100%" />
 </p>
 <br/>
 
-# 🛠 Tech Stack
+#  Tech Stack
 
 <p align="center">
   <img src="assets/tech-stack.svg" width="580" alt="Tech Stack Terminal" loading="lazy" />
@@ -63,7 +63,7 @@
 </p>
 <br/>
 
-# 📊 GitHub Stats
+#  GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-stats-extended.vercel.app/api?username=Ahmad-Ali-Shah&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" />
@@ -75,7 +75,7 @@
 </p>
 <br/>
 
-# 📫 Connect With Me
+#  Connect With Me
 
 <p align="center">
 
