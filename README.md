@@ -21,6 +21,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,50:a371f7,100:3fb950&height=3&section=header" width="100%" />
 </p>
+<br/>
 
 # 🚀 About Me
 
@@ -36,6 +37,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3fb950,50:a371f7,100:58a6ff&height=3&section=header" width="100%" />
 </p>
+<br/>
 
 # 🏆 Featured Projects
 
@@ -48,6 +50,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a371f7,50:58a6ff,100:3fb950&height=3&section=header" width="100%" />
 </p>
+<br/>
 
 # 🛠 Tech Stack
 
@@ -58,21 +61,19 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3fb950,50:58a6ff,100:a371f7&height=3&section=header" width="100%" />
 </p>
+<br/>
 
 # 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=i250817-oss&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=i250817-oss&theme=github-dark-blue&hide_border=true&background=0d1117" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=i250817-oss&theme=react-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=3fb950&point=a371f7" width="100%" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Ahmad-Ali-Shah&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ahmad-Ali-Shah&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a371f7&text_color=e6edf3" />
 </p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,50:3fb950,100:a371f7&height=3&section=header" width="100%" />
 </p>
+<br/>
 
 # 📫 Connect With Me
 
