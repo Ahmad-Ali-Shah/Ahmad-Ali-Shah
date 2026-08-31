@@ -24,7 +24,7 @@
 
 # 🚀 About Me
 
-<img align="right" width="180" src="https://raw.githubusercontent.com/i250817-oss/i250817-oss/output/snake.svg" alt="" />
+<img align="right" width="180" src="https://raw.githubusercontent.com/Ahmad-Ali-Shah/Ahmad-Ali-Shah/output/snake.svg" alt="" />
 
 - 2nd Year **Computer Science** student at **FAST NUCES**
 - Strong foundation in **C++**
