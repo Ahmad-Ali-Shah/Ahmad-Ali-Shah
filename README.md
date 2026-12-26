@@ -1,98 +1,99 @@
 <p align="center">
-  <img src="assets/ascii-face.svg" width="520" alt="ASCII Terminal Portrait" loading="lazy" />
-</p>
-
-<h1 align="center">Hi, I'm Ahmad Ali 👋</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Computer+Science+Student+%40+FAST+NUCES;Full+Stack+Web+Developer;AI+%26+Automation+Enthusiast;Game+Developer+%E2%80%A2+C%2B%2B+%26+SFML" alt="Typing SVG" />
+  <img src="./ahmad_github_banner.svg" alt="Ahmad Ali Shah : Computer Science, AI, Systems and Full Stack Web" width="100%" />
 </p>
 
 <p align="center">
-  <a href="mailto:ahmadaliofficial1155@gmail.com">
-    <img src="https://img.shields.io/badge/Email-ahmadaliofficial1155%40gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:codesahmad46@gmail.com">
+    <img src="https://img.shields.io/badge/Email-codesahmad46%40gmail.com-0B0B0D?style=flat-square&logo=gmail&logoColor=FF5500&labelColor=16161A" alt="Email Ahmad Ali Shah" />
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/ahmad-ali-745606385/">
-    <img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Ali-blue?style=for-the-badge&logo=linkedin" />
+  <a href="https://linkedin.com/in/ahmad-ali-fastianstarhash">
+    <img src="https://img.shields.io/badge/LinkedIn-Ahmad_Ali_Shah-0B0B0D?style=flat-square&logo=linkedin&logoColor=F5F5F2&labelColor=16161A" alt="LinkedIn Ahmad Ali Shah" />
+  </a>
+  &nbsp;
+  <a href="https://current-portfolio-seven-sigma.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_Site-0B0B0D?style=flat-square&logo=vercel&logoColor=F5F5F2&labelColor=16161A" alt="Portfolio Ahmad Ali Shah" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Ahmad-Ali-Shah/LeetCode">
+    <img src="https://img.shields.io/badge/LeetCode-59_Solved-0B0B0D?style=flat-square&logo=leetcode&logoColor=FF5500&labelColor=16161A" alt="LeetCode Ahmad Ali Shah" />
   </a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,50:a371f7,100:3fb950&height=3&section=header" width="100%" />
-</p>
 <br/>
 
-#  About Me
+## About : Ahmad Ali Shah
 
-<img align="right" width="180" src="https://raw.githubusercontent.com/Ahmad-Ali-Shah/Ahmad-Ali-Shah/output/snake.svg" alt="" loading="lazy" />
+<table>
+  <tr>
+    <td width="196" align="center" valign="middle">
+      <img src="./ahmad_portrait.svg" width="176" alt="Ahmad Ali Shah Portrait" />
+    </td>
+    <td valign="middle">
+      <strong>Ahmad Ali Shah</strong> is a Computer Science student at <strong>FAST NUCES Islamabad</strong> building fast software, smart AI tools, and modern web products.<br/><br/>
+      <b>Role</b> : Vice Head of Web Development at GDGoC FAST Islamabad<br/>
+      <b>Work</b> : Full Stack Developer shipping client web apps at Devllon Agency<br/>
+      <b>Focus</b> : Systems : AI Automation : Full Stack Web : Product Design<br/>
+      <b>Open To</b> : Summer 2027 Software Engineering and AI Internships
+    </td>
+  </tr>
+</table>
 
-- 2nd Year **Computer Science** student at **FAST NUCES**
-- Strong foundation in **C++**
-- Build modern **Full Stack Web Applications**
-- Passionate about **Artificial Intelligence** and automation
-- Enjoy creating games, developer tools, and interactive experiences
-- Always learning new technologies and solving challenging problems
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3fb950,50:a371f7,100:58a6ff&height=3&section=header" width="100%" />
-</p>
 <br/>
 
-#  Featured Projects
+## Selected Work
 
-| Project | Description |
-|---------|-------------|
-| **[Metal Slug](https://github.com/i250817-oss/Metal-Slug)** | A complete 2D shooter built in **C++ & SFML** featuring an infinite procedurally generated world, NEAT powered AI player, and FFT voice command launching. |
-| **[SP_Rite Width Finder](https://github.com/i250817-oss/SP_Rite-Width-Finder)** | Tool that automatically detects sprite boundaries, dimensions, and pixel coordinates for game development workflows. |
-| **[Solar Energy Optimization](https://github.com/i250817-oss/Solar-Energy-Optimization-WANT)** | Multivariable calculus project analyzing photovoltaic solar panel efficiency using mathematical modeling and linear regression. |
+| Project | What It Does | Links |
+| :--- | :--- | :--- |
+| **TODO SE** | Helps developers plan, design, and ship software faster with AI agents at a fraction of typical cost. | [Code](https://github.com/Ahmad-Ali-Shah/TODO-SE) |
+| **NetShield** | Lets exam halls monitor connected devices and block unauthorized internet access in real time. | [Code](https://github.com/Ahmad-Ali-Shah/SDA-Project-backlog) |
+| **PaperTrail VCS** | Tracks document history, restores past versions, and searches files instantly. | [Code](https://github.com/Ahmad-Ali-Shah/PaperTrail-VCS) |
+| **Linear Algebra AI** | Predicts sports scores, groups players accurately, and searches similar profiles from match data. | [Code](https://github.com/Ahmad-Ali-Shah/Linear-Algebra-AI-Analytics)&nbsp;:&nbsp;[Report](https://github.com/Ahmad-Ali-Shah/Linear-Algebra-AI-Analytics/blob/main/report.pdf) |
+| **Horizon Pro 3D** | Smooth interactive 3D headphones storefront with instant finish switching. | [Code](https://github.com/Ahmad-Ali-Shah/CoilHeadPhones3d) : [Live](https://coil-head-phones3d.vercel.app) |
+| **Tib e Nijat** | 30 second camera based health screening and triage tool for local pharmacies. | [Code](https://github.com/Ahmad-Ali-Shah/vytal-ai-hackathon) : [Live](https://vytal-ai-hackathon.vercel.app) |
+| **Metal Slug** | Fast 2D action game with an evolving AI player and voice launch. | [Code](https://github.com/Ahmad-Ali-Shah/Metal-Slug) |
+| **Solar Optimization** | Models solar panel energy output to help maximize power efficiency. | [Code](https://github.com/Ahmad-Ali-Shah/Solar-Energy-Optimization) |
+| **SP Rite Finder** | Automatically detects and exports sprite dimensions for game creators. | [Code](https://github.com/Ahmad-Ali-Shah/SP_Rite-Width-Finder) |
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a371f7,50:58a6ff,100:3fb950&height=3&section=header" width="100%" />
-</p>
 <br/>
 
-#  Tech Stack
+## Tools
 
 <p align="center">
-  <img src="assets/tech-stack.svg" width="580" alt="Tech Stack Terminal" loading="lazy" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0B0B0D?style=flat-square&logo=cplusplus&logoColor=F5F5F2" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-0B0B0D?style=flat-square&logo=python&logoColor=F5F5F2" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-0B0B0D?style=flat-square&logo=openjdk&logoColor=F5F5F2" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-0B0B0D?style=flat-square&logo=typescript&logoColor=F5F5F2" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-0B0B0D?style=flat-square&logo=react&logoColor=FF5500" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0B0B0D?style=flat-square&logo=nextdotjs&logoColor=F5F5F2" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-0B0B0D?style=flat-square&logo=nodedotjs&logoColor=F5F5F2" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0B0B0D?style=flat-square&logo=postgresql&logoColor=F5F5F2" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Linux-0B0B0D?style=flat-square&logo=linux&logoColor=FF5500" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-0B0B0D?style=flat-square&logo=git&logoColor=FF5500" alt="Git" />
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3fb950,50:58a6ff,100:a371f7&height=3&section=header" width="100%" />
-</p>
 <br/>
 
-#  GitHub Stats
+## Activity
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Ahmad-Ali-Shah&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=3fb950&text_color=e6edf3" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ahmad-Ali-Shah&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=a371f7&text_color=e6edf3" />
+  <img src="./ahmad_activity_wave.svg" alt="Ahmad Ali Shah Activity Pulse" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:58a6ff,50:3fb950,100:a371f7&height=3&section=header" width="100%" />
+  <img height="150" src="https://github-stats-extended.vercel.app/api?username=Ahmad-Ali-Shah&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=F5F5F2&icon_color=FF5500&text_color=9A9AA0&disable_animations=true" alt="Ahmad Ali Shah GitHub Stats" />
+  &nbsp;
+  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Ahmad-Ali-Shah&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=F5F5F2&text_color=9A9AA0&disable_animations=true" alt="Ahmad Ali Shah Top Languages" />
 </p>
+
 <br/>
 
-#  Connect With Me
+## Connect
 
 <p align="center">
-
-<a href="mailto:ahmadaliofficial1155@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/ahmad-ali-745606385/">
-<img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:0d1117&height=100&section=footer" width="100%" />
-</p>
-
-<p align="center">
-  <i>Thanks for visiting :p</i>
+  Hiring for Software Engineering, AI, or Full Stack roles? Let's talk.<br/><br/>
+  <a href="mailto:codesahmad46@gmail.com"><b>codesahmad46@gmail.com</b></a> &nbsp;:&nbsp;
+  <a href="https://linkedin.com/in/ahmad-ali-fastianstarhash"><b>LinkedIn</b></a> &nbsp;:&nbsp;
+  <a href="https://current-portfolio-seven-sigma.vercel.app"><b>Portfolio</b></a> &nbsp;:&nbsp;
+  <a href="https://github.com/Ahmad-Ali-Shah"><b>GitHub</b></a>
 </p>
