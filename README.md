@@ -53,7 +53,6 @@
 | **Tib e Nijat** | 30 second camera based health screening and triage tool for local pharmacies. | [Code](https://github.com/Ahmad-Ali-Shah/vytal-ai-hackathon) : [Live](https://vytal-ai-hackathon.vercel.app) |
 | **Metal Slug** | Fast 2D action game with an evolving AI player and voice launch. | [Code](https://github.com/Ahmad-Ali-Shah/Metal-Slug) |
 | **Solar Optimization** | Models solar panel energy output to help maximize power efficiency. | [Code](https://github.com/Ahmad-Ali-Shah/Solar-Energy-Optimization) |
-| **SP Rite Finder** | Automatically detects and exports sprite dimensions for game creators. | [Code](https://github.com/Ahmad-Ali-Shah/SP_Rite-Width-Finder) |
 
 <br/>
 
